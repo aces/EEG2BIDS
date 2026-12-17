@@ -21,7 +21,7 @@
     "eslint": "^8.57.1",
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-react": "^7.37.5",
-    "vite": "^8.3.6",
+    "vite": "^8.4.4",
     "vitest": "^5.1.0",
     "wait-on": "^9.5.1"
   },
