@@ -5,7 +5,7 @@
   "desktopName": "eeg2bids.desktop",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-switch": "^7.1.0",
